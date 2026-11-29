@@ -4775,21 +4775,6 @@
     "changelog": "# 1.1.1\n* Hide Message can be turned off in the settings\n* Choose whether hidden messages stay hidden until Discord restarts or across restarts\n# 1.1.0\n* Rewritten from scratch, with a faster database that also works when logs aren't saved across restarts\n* New dashboard (top of the settings): browse by server, channel, DM or person, filter deleted or edited, search, and jump to a message\n* Hide any message until you restart Discord from its long-press menu\n* Edit history is always logged and shown in chat (the option is gone), and edits that remove an attachment keep that attachment\n* Choose which media is saved: uploaded files or link embeds, and images, videos, audio or other files, with a size limit\n* Pre-download media everywhere or only in selected servers, channels, DMs and people, with exclusions and an option for your own messages\n* Saved audio and files open from storage, and their download button saves a copy to Downloads\n* Deletions and edits of messages logged in an earlier session are now recorded even if you haven't opened that chat\n* Simpler settings: each option shows its current choice and opens a pop-up, and filter lists have their own pages\n* Deleted tag and text colors: choose one of Discord's colors, or pick any color with a picker or hex code\n* Deleted media is kept across restarts whenever logs are\n* Message Logger options for servers, channels and DMs, and edit history, now open as full pages\n* Block or allow a person, or see what they had logged, from the three dots on their profile\n* HideMessagesLocally is uninstalled automatically, since Hide Message replaces it and it made the logger record hidden messages as deleted\n# 1.0.29\n* The clear logs dialog no longer stops opening after you open and close another screen, like settings or an image\n# 1.0.28\n* Timestamps follow the CustomTimestamps plugin's format when it is enabled\n# 1.0.27\n* Show when a message was deleted in the deleted tag and edit history\n# 1.0.26\n* Use Aliucord's themed confirmation dialog when clearing saved logs\n* Use Discord's native settings rows, headers and dividers\n# 1.0.25\n* Make media options disabled by default\n* Add .nomedia to the media folder\n# 1.0.24\n* Small redesign and add toggle to keep media after restart\n# 1.0.23\n* Pop-up redesign\n# 1.0.22\n* Logged images and videos are saved and stay visible after restarting the app.\n* Media is pre-downloaded as messages arrive, so deleted attachments show even if you weren't in the channel (can be turned off).\n* Deleted media also shows for the current session when the database is off.\n* Added a Message Logger entry to server, channel and DM long-press menus to block or allow them quickly.\n* Compact settings, filter lists with names, and a cleaner edit history popup.\n# 1.0.21\n* Redesign\n# 1.0.20\n* Database migration\n# 1.0.19\n* Modernize pop-ups in settings\n# 1.0.18\n* Rewrite the plugin entirely in Kotlin.\n* Modernize settings and the edit-history popup with selectable versions and individual copy actions.\n* Improve database reliability and edit-history storage, with bounded caches and loading limited to the current message range.\n* Store logs in Aliucord/BetterMessageLogger.db without WAL, SHM, or disk journal files.\n# 1.0.17\n* Fix NitroSpoof\n# 1.0.16\n* Remove inline edit history immediately when deleting a logged message.\n# 1.0.15\n* Add visual color picker\n# 1.0.14\n* Add option to show edit logs in chat history (like other loggers)\n* Add option to change text color (eleted tag doesnt need to be hidden now)\n# 1.0.13\n* Fix HideMessages\n# 1.0.12\n* Add option to disable deleted tag\n* Add option to disable edit logs\n# 1.0.11\n* Fix PluginDownloader in link context menu\n# 1.0.10\n* Added a customizable color for the deleted-message tag and fixed crashes caused by excessive message-cache memory usage.\n# 1.0.9\n* Fixed context menus failing after deleting messages with images.\n# 1.0.8\n* Fixed deleted bot messages not being logged or restored.\n# 1.0.7\n* Fixed deleted messages being repositioned as older or newer live batches load.\n# 1.0.6\n* Fixed logged messages interfering with older/newer loading, channel jumps, and re-entry.\n# 1.0.5\n* Fixed database messages interfering with loading older live messages.\n# 1.0.4\n* Fixed channel and server whitelist/blacklist filtering for your own messages.\n# 1.0.3\n* Fixed link long-press context menus so PluginDownloader actions remain available.\n# 1.0.2\n* Modernized the settings screen with grouped sections, switches, action buttons, and improved spacing.\n# 1.0.1\n* Fixed message emojis not loading when deleted-message labels are applied.\n* Fixed the deleted marker not appearing on restored messages.\n* Moved BetterMessageLogger actions below the reaction picker.\n# 1.0.0\n* Initial plugin release!"
   },
   {
-    "name": "Bio300",
-    "description": "Backports the 300-character bio limit to the native profile editor.",
-    "version": "1.0.0",
-    "authors": [
-      {
-        "name": "yutaplug",
-        "id": 1202406828248408134,
-        "hyperlink": true
-      }
-    ],
-    "url": "https://cdn.jsdelivr.net/gh/yutaplug/yutaplugins@refs/heads/builds/Bio300.zip",
-    "repoUrl": "https://github.com/yutaplug/yutaplugins",
-    "changelog": null
-  },
-  {
     "name": "BlockCalls",
     "description": "Silently ignores all incoming calls: no ringing screen, no sound and no call notification.",
     "version": "1.0.0",
@@ -4803,21 +4788,6 @@
     "url": "https://cdn.jsdelivr.net/gh/yutaplug/yutaplugins@refs/heads/builds/BlockCalls.zip",
     "repoUrl": "https://github.com/yutaplug/yutaplugins",
     "changelog": null
-  },
-  {
-    "name": "ConnectionInfo",
-    "description": "Backports profile connection details, including Steam games, Reddit karma, and member dates.",
-    "version": "1.0.1",
-    "authors": [
-      {
-        "name": "yutaplug",
-        "id": 1202406828248408134,
-        "hyperlink": true
-      }
-    ],
-    "url": "https://cdn.jsdelivr.net/gh/yutaplug/yutaplugins@refs/heads/builds/ConnectionInfo.zip",
-    "repoUrl": "https://github.com/yutaplug/yutaplugins",
-    "changelog": "# 1.0.1\n* Tapping a connection opens its menu again after you open and close another screen, like settings or an image\n\n# 1.0.0\n* Initial release"
   },
   {
     "name": "CopyUserInfo",
@@ -4941,58 +4911,18 @@
   },
   {
     "name": "Fixes",
-    "description": "Fixes essential features of Discord 126.21. Each fix can be turned on or off in the plugin settings.",
-    "version": "1.1.4",
+    "description": "Fixes what's broken in Discord 126.21 and brings back features from newer Discord: slash commands, bot message layouts and forms, voice calls with end-to-end encryption, the soundboard, new Markdown and more. Options are sorted into Essential, Backports and Other, and each can be turned on or off in the plugin settings.",
+    "version": "1.1.5",
     "authors": [
       {
         "name": "yutaplug",
         "id": 1202406828248408134,
         "hyperlink": true
-      },
-      {
-        "name": "TsyQax",
-        "id": 0,
-        "hyperlink": false
-      },
-      {
-        "name": "secp192k1",
-        "id": 0,
-        "hyperlink": false
-      },
-      {
-        "name": "zt64",
-        "id": 0,
-        "hyperlink": false
-      },
-      {
-        "name": "pilotbellyt-spec",
-        "id": 0,
-        "hyperlink": false
-      },
-      {
-        "name": "js6pak",
-        "id": 0,
-        "hyperlink": false
       }
     ],
     "url": "https://cdn.jsdelivr.net/gh/yutaplug/yutaplugins@refs/heads/builds/Fixes.zip",
     "repoUrl": "https://github.com/yutaplug/yutaplugins",
-    "changelog": "# 1.1.4\n* GitHub updater: new \"Ask to restart after updating\" setting. Choose a dialog, a bar at the bottom of the screen like Aliucord's own updater, or no prompt at all\n\n# 1.1.3\n* GitHub updater: new \"Show a popup after updating\" setting, to turn off the \"Successfully updated\" popup shown after restarting\n\n# 1.1.2\n* Leaderboard messages: new fix that shows the server gaming leaderboard's messages (a new week, a new 1st place, the weekly winner) instead of \"Original message was deleted\"\n* Darker images in search: new fix for images and videos in search results looking darker when searching in DMs\n\n# 1.1.1\n* Delete server: new fix for deleting a server failing with \"You are unauthorized to perform this request\" when you have 2FA\n\n# 1.1.0\n* Videos loading forever: new fix for videos that never start playing (often tall, high-resolution screen recordings). When the phone's first video decoder can't play a video, the others are tried, like on newer Discord\n* Voice and video calls: soundboard. Sounds played by others in your voice channel are heard, and the soundboard button in the call controls opens a picker of sounds to play, with search and a preview button on each sound: Discord's default sounds, the server's own, and every other server's (marked, since those need Nitro)\n* Voice and video calls: voice channel statuses are shown in the channel list and under the channel name in calls, with custom emojis. Tap the channel name at the top of the call screen to set yours; the emoji button adds emojis\n* Yourself in voice channels: new fix that shows you in a voice channel's member list when you're in it on another device, like newer Discord\n* GitHub updater: changelogs show the date each version was released\n* Markdown: ```diff code blocks are highlighted like on desktop, with added lines in green and removed lines in red\n\n# 1.0.14\n* Voice and video calls: new fix that makes voice calls, server voice channels, camera video and screen sharing work again, with the end-to-end encryption (DAVE) Discord now requires. Type /davevoice in a call to see its status\n\n# 1.0.13\n* GitHub updater: new \"Update from the popup\" option. Turn it off and tapping the updates popup opens the Updater, so you can read the changelogs and choose what to install\n\n# 1.0.12\n* Attachment previews: new fix for the preview of a file you add to a message (like a .zip) sometimes showing an image you added before\n\n# 1.0.11\n* New badges: turned off for now, since it could log you out of Discord. It will come back once it's safe\n* GitHub updater: update messages are now a popup at the top of the app instead of a bar at the bottom, so they don't cover the chat or the navigation bar. Tap it to update, or swipe it away\n* GitHub updater: new options to turn the popups off, or to also get a phone notification\n* GitHub updater: ignore plugins you don't want updates for, from their update or under Ignored\n* GitHub updater: checks again if GitHub couldn't be reached right after starting\n\n# 1.0.10\n* GitHub updater: no longer replaces a plugin you installed by hand before restarting with an older version from GitHub. It now shows that a restart is needed instead\n* GitHub updater: plugin updates show when the new version was released\n* GitHub updater: tap a plugin under Up to date to see its changelog\n\n# 1.0.9\n* Screen refresh: now on by default. It also stops the second reload Discord started right after the fix put your language back, which is why it didn't work before\n\n# 1.0.8\n* GitHub updater: replaces the Raw GitHub updater, and Aliucord's own updater for both plugins and Aliucord itself. Updates come straight from GitHub at the latest commit, so new versions show up right away, and each download is checked before it replaces the old version, which fixes plugins asking to restart over and over\n* GitHub updater: a new Updater screen, a message with an Update button when updates are found at startup, a restart prompt after updating, and a message saying what was updated after the restart, with its changelog\n* GitHub updater: Aliucord's changelog now shows what changed, from the Aliucord documentation site\n\n# 1.0.7\n* New badges: new fix that shows newer Discord badges on profiles, like Account Age, which Discord didn't send to Aliucord\n* Paste images: new fix that lets you paste images from the clipboard into the chat box as attachments\n* Screen refresh: off by default for now, since it doesn't work for everyone yet. If you were asked to, you can turn it on and save a log from the plugin settings\n\n# 1.0.6\n* Screen refresh: new fix for the app reloading and jumping back to the start of the chat or settings after you close an image, a video or a settings page, on some phones\n* Message links: links to a channel, thread or forum post now open in Aliucord instead of the browser\n* Message links: jumping to a message in a forum post or thread that isn't loaded yet, from search, a link or a reminder, now opens it instead of the server's default channel\n\n# 1.0.5\n* Slow uploads and downloads: new fix for uploads and media loading very slowly on networks without IPv6, where the app first waited for IPv6 connections to time out\n\n# 1.0.4\n* Markdown: rewritten from scratch\n* Markdown: code blocks no longer lose their background, also after an edit, and fit inside quotes and lists. One-line ```code``` shows as a box too\n* Markdown: numbered lists now render after a line of text\n* Markdown: each heading can have its own color, set in Markdown appearance\n* Markdown: reply previews show a heading's text instead of a big heading\n* Markdown: the settings explain what each part of the fix does\n\n# 1.0.3\n* Added Plugin menus: menus and popups from plugins no longer stop opening after you open and close another screen, like settings or an image\n* Added Message menu in search: holding a message in search opens its menu instead of jumping to it\n* Added Server long press: the menu from holding a server or folder no longer closes by itself when you let go\n* Markdown: the reset dialog in the settings no longer stops opening after you open and close another screen, like settings or an image\n\n# 1.0.2\n* Markdown: numbered lists (1. 2. 3.) now render, and dashes after a numbered item continue its numbering like on current Discord\n\n# 1.0.1\n* Added Message width (from zt64's MessageWidthFix): embeds and stickers use the full chat width\n* Added Server settings (from pilotbellyt-spec's ServerSettingsFix): the bans list and audit log load again, and invite durations read properly\n* Added Mentioned users (from js6pak's ValidUser): mentions of users that show as invalid-user are fetched\n* Added GIF sticker animation: GIF stickers follow the sticker animation setting\n* Heading 3 is now normal text size by default, like current Discord\n* MessageWidthFix, ServerSettingsFix and ValidUser are uninstalled automatically, since Fixes replaces them\n\n# 1.0.0\n* Initial release"
-  },
-  {
-    "name": "GameMentions",
-    "description": "Backports @game mentions: type @game to search for a game and mention it.",
-    "version": "1.0.0",
-    "authors": [
-      {
-        "name": "yutaplug",
-        "id": 1202406828248408134,
-        "hyperlink": true
-      }
-    ],
-    "url": "https://cdn.jsdelivr.net/gh/yutaplug/yutaplugins@refs/heads/builds/GameMentions.zip",
-    "repoUrl": "https://github.com/yutaplug/yutaplugins",
-    "changelog": null
+    "changelog": "# 1.1.5\n* Settings: options are now sorted into three tabs, Essential, Backports and Other, each with a short explanation. Essential and Backports options are on by default, Other options stay off until you turn them on\n* Settings: when an option replaces a plugin you have installed, a popup lists each plugin with the option that replaces it. Tap it to switch to the options\n* Slash commands: new backport. Type / to see and use the commands of the server's bots, of a bot in its DM, and of apps added to your account or to a group DM, like newer Discord. Aliucord's own commands keep their section. Commands also show right after starting Discord, from the last list kept on your phone\n* Bot message layouts: new backport that shows the newer layouts bots send (Components v2): text, images and galleries, files, separators, and boxes with a colored bar, with their buttons. Link previews made the same way (like a card with buttons under a link) show too\n* Forms: new backport that shows the forms bots open in the current format: fields with labels and descriptions, choices, radio buttons, checkboxes and text\n* @game mentions, @time timestamps, Image descriptions, Discord links, Notification settings, Report menus, Report Raid, Profile connections, 300-character bios and Voice channel menu: new backports\n* Instant messages, Paste stickers and Keep channel list scroll: new options under Other. Instant messages shows the messages you send at once, with no animations\n* GIF picker animation: the GIF picker follows \"Automatically play GIFs\", including the category previews, so GIFs stay still when it's off\n* GIF picker cache: GIFs you've seen in the picker are kept on your phone and show right away next time. On by default, using up to 100MB\n* Sticker picker animation: the sticker picker follows \"Sticker animation\", so stickers stay still when it's set to animate on interaction or never\n* Media access: fixes \"Media access denied\" when picking a file or picture (like a new profile picture) while the camera permission is off\n* Markdown while typing: new option that shows Markdown in the chat box as you type, like Discord on desktop: bold, italics, underline, strikethrough, code, spoilers and headings, with the formatting characters faded. Escaped characters (like \\*this\\*) stay plain\n* Voice and video calls: fixed people not hearing each other in calls with end-to-end encryption, and the call buttons being cut off on small screens\n* Soundboard: no longer freezes the app when you're in many servers. The button matches the other call buttons and sits next to End Call, and the panel has Mute Soundboard, Soundboard Volume and a Voice Changer. The voice changer has its own page: pitch, robot, radio and echo effects, a slider for each, effect strength, mic volume, and a Hear yourself switch to try an effect\n* Screen refresh: no longer flips the app's layout to right-to-left\n* Server settings: invites that last longer than about 24 days (like 30 days) count down properly instead of showing 00:00:00:00. Its sub-options are gone; everything it fixes is always on\n* Leaderboard messages: fixed Discord crashing on startup on Android 7. Turning the option on now needs a restart\n* GitHub updater: clearer description for \"Show update popups\"\n* Notification settings: the badge options work without restarting Discord first\n* Markdown: hex colors with transparency (#RRGGBBAA) show the right color, game icons stay hidden in spoilers, and the game profile keeps its name if Android reloads it. In Markdown appearance, colors are picked with Discord's color picker and sizes with sliders\n* Many options were rewritten from scratch, fixing small bugs along the way: Markdown, Font scaling, Friend requests, Settings, Message links, Mentioned users, Search history, Server sheet, Server nickname, Server settings, QR code login, Message width, GIF downloads, Forum tags, Instant messages, Discord links, Notification settings, Profile connections, Image descriptions, @time timestamps, Voice channel menu, Keep channel list scroll, Paste stickers, Report Raid, Report menus, 300-character bios and @game mentions\n# 1.1.4\n* GitHub updater: new \"Ask to restart after updating\" setting. Choose a dialog, a bar at the bottom of the screen like Aliucord's own updater, or no prompt at all\n\n# 1.1.3\n* GitHub updater: new \"Show a popup after updating\" setting, to turn off the \"Successfully updated\" popup shown after restarting\n\n# 1.1.2\n* Leaderboard messages: new fix that shows the server gaming leaderboard's messages (a new week, a new 1st place, the weekly winner) instead of \"Original message was deleted\"\n* Darker images in search: new fix for images and videos in search results looking darker when searching in DMs\n\n# 1.1.1\n* Delete server: new fix for deleting a server failing with \"You are unauthorized to perform this request\" when you have 2FA\n\n# 1.1.0\n* Videos loading forever: new fix for videos that never start playing (often tall, high-resolution screen recordings). When the phone's first video decoder can't play a video, the others are tried, like on newer Discord\n* Voice and video calls: soundboard. Sounds played by others in your voice channel are heard, and the soundboard button in the call controls opens a picker of sounds to play, with search and a preview button on each sound: Discord's default sounds, the server's own, and every other server's (marked, since those need Nitro)\n* Voice and video calls: voice channel statuses are shown in the channel list and under the channel name in calls, with custom emojis. Tap the channel name at the top of the call screen to set yours; the emoji button adds emojis\n* Yourself in voice channels: new fix that shows you in a voice channel's member list when you're in it on another device, like newer Discord\n* GitHub updater: changelogs show the date each version was released\n* Markdown: ```diff code blocks are highlighted like on desktop, with added lines in green and removed lines in red\n\n# 1.0.14\n* Voice and video calls: new fix that makes voice calls, server voice channels, camera video and screen sharing work again, with the end-to-end encryption (DAVE) Discord now requires. Type /davevoice in a call to see its status\n\n# 1.0.13\n* GitHub updater: new \"Update from the popup\" option. Turn it off and tapping the updates popup opens the Updater, so you can read the changelogs and choose what to install\n\n# 1.0.12\n* Attachment previews: new fix for the preview of a file you add to a message (like a .zip) sometimes showing an image you added before\n\n# 1.0.11\n* New badges: turned off for now, since it could log you out of Discord. It will come back once it's safe\n* GitHub updater: update messages are now a popup at the top of the app instead of a bar at the bottom, so they don't cover the chat or the navigation bar. Tap it to update, or swipe it away\n* GitHub updater: new options to turn the popups off, or to also get a phone notification\n* GitHub updater: ignore plugins you don't want updates for, from their update or under Ignored\n* GitHub updater: checks again if GitHub couldn't be reached right after starting\n\n# 1.0.10\n* GitHub updater: no longer replaces a plugin you installed by hand before restarting with an older version from GitHub. It now shows that a restart is needed instead\n* GitHub updater: plugin updates show when the new version was released\n* GitHub updater: tap a plugin under Up to date to see its changelog\n\n# 1.0.9\n* Screen refresh: now on by default. It also stops the second reload Discord started right after the fix put your language back, which is why it didn't work before\n\n# 1.0.8\n* GitHub updater: replaces the Raw GitHub updater, and Aliucord's own updater for both plugins and Aliucord itself. Updates come straight from GitHub at the latest commit, so new versions show up right away, and each download is checked before it replaces the old version, which fixes plugins asking to restart over and over\n* GitHub updater: a new Updater screen, a message with an Update button when updates are found at startup, a restart prompt after updating, and a message saying what was updated after the restart, with its changelog\n* GitHub updater: Aliucord's changelog now shows what changed, from the Aliucord documentation site\n\n# 1.0.7\n* New badges: new fix that shows newer Discord badges on profiles, like Account Age, which Discord didn't send to Aliucord\n* Paste images: new fix that lets you paste images from the clipboard into the chat box as attachments\n* Screen refresh: off by default for now, since it doesn't work for everyone yet. If you were asked to, you can turn it on and save a log from the plugin settings\n\n# 1.0.6\n* Screen refresh: new fix for the app reloading and jumping back to the start of the chat or settings after you close an image, a video or a settings page, on some phones\n* Message links: links to a channel, thread or forum post now open in Aliucord instead of the browser\n* Message links: jumping to a message in a forum post or thread that isn't loaded yet, from search, a link or a reminder, now opens it instead of the server's default channel\n\n# 1.0.5\n* Slow uploads and downloads: new fix for uploads and media loading very slowly on networks without IPv6, where the app first waited for IPv6 connections to time out\n\n# 1.0.4\n* Markdown: rewritten from scratch\n* Markdown: code blocks no longer lose their background, also after an edit, and fit inside quotes and lists. One-line ```code``` shows as a box too\n* Markdown: numbered lists now render after a line of text\n* Markdown: each heading can have its own color, set in Markdown appearance\n* Markdown: reply previews show a heading's text instead of a big heading\n* Markdown: the settings explain what each part of the fix does\n\n# 1.0.3\n* Added Plugin menus: menus and popups from plugins no longer stop opening after you open and close another screen, like settings or an image\n* Added Message menu in search: holding a message in search opens its menu instead of jumping to it\n* Added Server long press: the menu from holding a server or folder no longer closes by itself when you let go\n* Markdown: the reset dialog in the settings no longer stops opening after you open and close another screen, like settings or an image\n\n# 1.0.2\n* Markdown: numbered lists (1. 2. 3.) now render, and dashes after a numbered item continue its numbering like on current Discord\n\n# 1.0.1\n* Added Message width: embeds and stickers use the full chat width\n* Added Server settings: the bans list and audit log load again, and invite durations read properly\n* Added Mentioned users: mentions of users that show as invalid-user are fetched\n* Added GIF sticker animation: GIF stickers follow the sticker animation setting\n* Heading 3 is now normal text size by default, like current Discord\n* MessageWidthFix, ServerSettingsFix and ValidUser are uninstalled automatically, since Fixes replaces them\n\n# 1.0.0\n* Initial release"
   },
   {
     "name": "GroupMedia",
@@ -5053,51 +4983,6 @@
     "url": "https://cdn.jsdelivr.net/gh/yutaplug/yutaplugins@refs/heads/builds/IRC.zip",
     "repoUrl": "https://github.com/yutaplug/yutaplugins",
     "changelog": "# 1.0.3\n* Fix settings spacing to match Discord's.\n* Fix extra space above and below replies, and show the replied message on one line like desktop.\n* Align reactions, embeds, videos, stickers and bot components with the message text.\n* Lay out system messages like desktop compact mode, with the time and icon on the same line.\n* Show search results in Discord's regular layout, like desktop.\n* Keep timestamps clear of the highlight bar on mentions and replies to you.\n* Support MessageLatency's indicator before the author name.\n# 1.0.2\n* Make it more like desktop-style and fix spacing issues.\n# 1.0.1\n* Rewrite the plugin entirely in Kotlin.\n* Hide avatars by default and add a Show avatars setting.\n* Fix author and avatar alignment for grouped messages and replies.\n* Preserve themed author fonts and remove forced bold styling.\n* Align authors and message text on the same baseline.\n* Wrap long names and let message continuation lines flow beneath them.\n* Match reply and message spine thickness and stop the spine at the end of the author name.\n# 1.0.0\n* Add an IRC-style compact chat layout with inline authors, timestamps, avatars, and message spines."
-  },
-  {
-    "name": "ImageDescriptions",
-    "description": "Backports image descriptions and tappable ALT labels to attachments.",
-    "version": "1.0.0",
-    "authors": [
-      {
-        "name": "yutaplug",
-        "id": 1202406828248408134,
-        "hyperlink": true
-      }
-    ],
-    "url": "https://cdn.jsdelivr.net/gh/yutaplug/yutaplugins@refs/heads/builds/ImageDescriptions.zip",
-    "repoUrl": "https://github.com/yutaplug/yutaplugins",
-    "changelog": null
-  },
-  {
-    "name": "InstantMessages",
-    "description": "Shows outgoing messages instantly without chat-list animations.",
-    "version": "1.0.3",
-    "authors": [
-      {
-        "name": "yutaplug",
-        "id": 1202406828248408134,
-        "hyperlink": true
-      }
-    ],
-    "url": "https://cdn.jsdelivr.net/gh/yutaplug/yutaplugins@refs/heads/builds/InstantMessages.zip",
-    "repoUrl": "https://github.com/yutaplug/yutaplugins",
-    "changelog": "# 1.0.3\n* Added a setting to grey out messages while they're sending.\n* Added a setting to turn chat and keyboard animations on or off.\n* Fixed animations sometimes not coming back after disabling the plugin.\n\n# 1.0.2\n* Rewrote the plugin in Kotlin.\n* Fixed repeated scrolling and preserved chat position when switching channels.\n* Improved message acknowledgement matching and limited delayed chat updates.\n* Fixed compatibility with Android versions below 11.\n* Restored animations and pending-message opacity when disabling the plugin.\n\n# 1.0.0\n* Initial release."
-  },
-  {
-    "name": "KeepChannelScroll",
-    "description": "Remembers the channel list scroll position of each server, even after restarting the app.",
-    "version": "1.0.0",
-    "authors": [
-      {
-        "name": "yutaplug",
-        "id": 1202406828248408134,
-        "hyperlink": true
-      }
-    ],
-    "url": "https://cdn.jsdelivr.net/gh/yutaplug/yutaplugins@refs/heads/builds/KeepChannelScroll.zip",
-    "repoUrl": "https://github.com/yutaplug/yutaplugins",
-    "changelog": null
   },
   {
     "name": "LargeUploads",
@@ -5205,21 +5090,6 @@
     "changelog": "# 1.0.1\n* \"Remind me\" no longer stops opening after you open and close another screen, like settings or an image\n\n# 1.0.0\n* Initial release"
   },
   {
-    "name": "NewLinks",
-    "description": "Displays Discord channel, message, and attachment links with icons and readable labels.",
-    "version": "1.0.1",
-    "authors": [
-      {
-        "name": "yutaplug",
-        "id": 1202406828248408134,
-        "hyperlink": true
-      }
-    ],
-    "url": "https://cdn.jsdelivr.net/gh/yutaplug/yutaplugins@refs/heads/builds/NewLinks.zip",
-    "repoUrl": "https://github.com/yutaplug/yutaplugins",
-    "changelog": null
-  },
-  {
     "name": "NewThemes",
     "description": "Backports Light, Ash, Dark and Onyx with account theme sync.",
     "version": "1.0.3",
@@ -5233,21 +5103,6 @@
     "url": "https://cdn.jsdelivr.net/gh/yutaplug/yutaplugins@refs/heads/builds/NewThemes.zip",
     "repoUrl": "https://github.com/yutaplug/yutaplugins",
     "changelog": "# 1.0.3\n* Nitro themes: fix sticky headers (member list sections, emoji and sticker categories) not matching the gradient\n* Nitro themes: blend nameplates and other see-through backgrounds into the gradient\n# 1.0.1\n* Fix compatibility with Android 7.1 and fix refreshing issues"
-  },
-  {
-    "name": "Notifications",
-    "description": "Backports account notification preferences to a dedicated Notifications settings page.",
-    "version": "1.0.2",
-    "authors": [
-      {
-        "name": "yutaplug",
-        "id": 1202406828248408134,
-        "hyperlink": true
-      }
-    ],
-    "url": "https://cdn.jsdelivr.net/gh/yutaplug/yutaplugins@refs/heads/builds/Notifications.zip",
-    "repoUrl": "https://github.com/yutaplug/yutaplugins",
-    "changelog": "# 1.0.2\n* Fix section headers, dividers and descriptions to fully match Discord's settings style.\n# 1.0.1\n* Redesign the settings page with native Discord headers and spacing.\n* Remove the \"Settings saved\" and \"Saving changes\" status messages; only loading and errors are shown.\n# 1.0.0\n* Initial release"
   },
   {
     "name": "Onboarding",
@@ -5415,36 +5270,6 @@
     "changelog": "# 1.0.0\n* Initial release."
   },
   {
-    "name": "ReportForm",
-    "description": "Backports Discord's current message report categories and form inputs.",
-    "version": "1.0.0",
-    "authors": [
-      {
-        "name": "yutaplug",
-        "id": 1202406828248408134,
-        "hyperlink": true
-      }
-    ],
-    "url": "https://cdn.jsdelivr.net/gh/yutaplug/yutaplugins@refs/heads/builds/ReportForm.zip",
-    "repoUrl": "https://github.com/yutaplug/yutaplugins",
-    "changelog": null
-  },
-  {
-    "name": "ReportRaid",
-    "description": "Backports Report Raid to the server sheet menu.",
-    "version": "1.0.0",
-    "authors": [
-      {
-        "name": "yutaplug",
-        "id": 1202406828248408134,
-        "hyperlink": true
-      }
-    ],
-    "url": "https://cdn.jsdelivr.net/gh/yutaplug/yutaplugins@refs/heads/builds/ReportRaid.zip",
-    "repoUrl": "https://github.com/yutaplug/yutaplugins",
-    "changelog": null
-  },
-  {
     "name": "ServerDiscovery",
     "description": "Adds a Server Discovery button to the server list.",
     "version": "1.0.3",
@@ -5488,21 +5313,6 @@
     "url": "https://cdn.jsdelivr.net/gh/yutaplug/yutaplugins@refs/heads/builds/SquareServers.zip",
     "repoUrl": "https://github.com/yutaplug/yutaplugins",
     "changelog": "# 1.0.1\n* Add a corner radius option in plugin settings"
-  },
-  {
-    "name": "StickerPaste",
-    "description": "Picking a sticker in the sticker picker pastes it into the chat box instead of sending it right away.",
-    "version": "1.0.0",
-    "authors": [
-      {
-        "name": "yutaplug",
-        "id": 1202406828248408134,
-        "hyperlink": true
-      }
-    ],
-    "url": "https://cdn.jsdelivr.net/gh/yutaplug/yutaplugins@refs/heads/builds/StickerPaste.zip",
-    "repoUrl": "https://github.com/yutaplug/yutaplugins",
-    "changelog": null
   },
   {
     "name": "SuperReactions",
@@ -5550,21 +5360,6 @@
     "changelog": "# 1.0.9\n* Discord links now work for backgrounds, fonts, sounds and icons. Expiring attachment links are renewed automatically.\n* Themes with a Discord background are only turned off when the image was deleted from Discord.\n* Fix Discord crashing when the screen was rotated or the app was in the background while picking a file in the theme editor.\n\n# 1.0.8\n* Fix Discord crashing when opening the Icons page of the theme editor once a theme has icons set.\n\n# 1.0.7\n* Backgrounds, fonts, sounds and icons can now be picked from your gallery or files app in the theme editor, not only added as links.\n\n# 1.0.6\n* Themes can now replace any of Discord's icons, with an image or with another Discord icon. Set them in the new Icons page of the theme editor.\n* Added a Custom icons switch to turn off icons from themes.\n* Fix some features unsupported on your device not being listed in the Status section.\n\n# 1.0.5\n* Fix some elements not being themed on some newer Android versions.\n\n# 1.0.4\n* Fix settings pages crashing with an animated background in Chat & Settings transparency mode.\n\n# 1.0.3\n* Fix the Themes settings and theme editor closing when a change was applied.\n\n# 1.0.2\n* Changes made in the Themes settings and theme editor now apply right away, without going back first.\n\n# 1.0.1\n* Fix the status bar staying hidden after restarting Discord with a theme enabled.\n* Fix icons such as the log out button becoming invisible with themes that use transparent backgrounds.\n* Fix muted channels and forum thread lines becoming invisible. Colors now change exactly where they did with Themer.\n\n# 1.0.0\n* Initial release."
   },
   {
-    "name": "Time",
-    "description": "Backports the desktop @time timestamp picker with native Discord autocomplete rows.",
-    "version": "1.0.1",
-    "authors": [
-      {
-        "name": "yutaplug",
-        "id": 1202406828248408134,
-        "hyperlink": true
-      }
-    ],
-    "url": "https://cdn.jsdelivr.net/gh/yutaplug/yutaplugins@refs/heads/builds/Time.zip",
-    "repoUrl": "https://github.com/yutaplug/yutaplugins",
-    "changelog": "# 1.0.1\n* Type a time after @time (like `@time 5pm`, `@time 13:30` or `@time in 2h`) to get formats for the next and previous occurrence, like desktop."
-  },
-  {
     "name": "TranslateMessages",
     "description": "Translate messages from the message menu, or automatically, into the language you choose.",
     "version": "1.1.3",
@@ -5593,21 +5388,6 @@
     "url": "https://cdn.jsdelivr.net/gh/yutaplug/yutaplugins@refs/heads/builds/TypingNotifications.zip",
     "repoUrl": "https://github.com/yutaplug/yutaplugins",
     "changelog": "# 1.0.2\n* The in-app banner shows right away instead of sometimes waiting behind Discord's own notices or showing late\n* The banner no longer disappears when Discord reopens its screen shortly after startup\n* The banner's top-right button is a close button instead of a settings gear"
-  },
-  {
-    "name": "VoiceChannelMenu",
-    "description": "Adds a long-press menu to voice channels with Copy Link and Copy ID.",
-    "version": "1.0.0",
-    "authors": [
-      {
-        "name": "yutaplug",
-        "id": 1202406828248408134,
-        "hyperlink": true
-      }
-    ],
-    "url": "https://cdn.jsdelivr.net/gh/yutaplug/yutaplugins@refs/heads/builds/VoiceChannelMenu.zip",
-    "repoUrl": "https://github.com/yutaplug/yutaplugins",
-    "changelog": "# 1.0.0\n* Initial release"
   },
   {
     "name": "VoiceMessages",
