@@ -644,6 +644,46 @@
     "changelog": "# 1.0.2\n* Light mode profiles are now supported, which means you can now flashbang yourself using Aliucord! You're welcome. \n* Oh and dark mode profiles stay the same. Yeah."
   },
   {
+    "name": "SpoofMessages",
+    "description": "SpoofMessages that spoofs your characters into similar characters (ex. AcE != АсЕ). URLs, angle-bracket tokens, mentions, shortcode emojis and email addresses are not spoofed. This plugin is intended for fun and harmless purposes only. Please use responsibly.",
+    "version": "1.0.2",
+    "authors": [
+      {
+        "name": "nekochaostar",
+        "id": 481738143666667557,
+        "hyperlink": true
+      },
+      {
+        "name": "_fromstarsabove",
+        "id": 1531292784672247890,
+        "hyperlink": true
+      }
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/LlanderSei/Aliucord-Plugins-Repo@refs/heads/builds/SpoofMessages.zip",
+    "repoUrl": "https://github.com/LlanderSei/Aliucord-Plugins-Repo",
+    "changelog": "# 1.0.2\n* Added a wordlist setting to ignore certain words from being spoofed, including options if the wordlist is blacklisted or whitelisted.\n\n# 1.0.1\n* Added a setting to ignore certain characters from being spoofed. (ex. \"AcE\" with \"АcE\" if \"A\" is ignored)\n\n# 1.0.0\nSpoofMessages initial plugin release!\nSpoofs your characters into similar characters (ex. AcE != АсЕ).\n\n* Settings included invisible spaces between characters, and to toggle hold send messages for unspoof threshold.\n\n# User disclaimer: This plugin is intended for fun and harmless purposes only. Please use responsibly."
+  },
+  {
+    "name": "UITweaksV2",
+    "description": "Certain UI Tweaks such as: Horizontal Guild Rails, Sticky DM button, Hide User DMs, Number Badge on DMs button, and other stuff can be added in the future, idk.",
+    "version": "1.0.4",
+    "authors": [
+      {
+        "name": "nekochaostar",
+        "id": 481738143666667557,
+        "hyperlink": true
+      },
+      {
+        "name": "_fromstarsabove",
+        "id": 1531292784672247890,
+        "hyperlink": true
+      }
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/LlanderSei/Aliucord-Plugins-Repo@refs/heads/builds/UITweaksV2.zip",
+    "repoUrl": "https://github.com/LlanderSei/Aliucord-Plugins-Repo",
+    "changelog": "# 1.0.4\n* Fixed the message bubbles alignment on 2nd+ bubbles\n* Fixed ghost spaces/bubbles that may randomly appear above the attachments/direct embeds/stickers/polls/rich embeds (webhooks or no URLs/text) if it's only the sole message (no text included) on every 1st row of message in new sets of the same author. (Ts was exhausting af...).\n* Fixed bubbles appearing for masked URLs for images or gifs.\n* Message bubbles are disabled in the server/DM search results view (\"Search in {server}\") and Recent Mentions.\n* Only a single URL is hidden for direct image embeds; messages with 2+ URLs keep them like stock.\n\n# 1.0.3\n* Added Message bubbles option under Message Options\n* Message bubbles customization: Corner radius, color (ARGB), slit distance and slit toggle for bubbles\n\n# 1.0.2\n* Update the plugin's setting to show grouped options for better organization.\n* Added an option for message action to be displayed in a grid instead of a list.\n\n# 1.0.1\n* Added an animation for the Horizontal server bar.\n* Fixed Sticky DMs button having a stale state.\n* Fixed Horizontal server bar not restoring in rare cases such as theme changing or account switching.\n* Fixed long pressing Sticky DMs button that leads to crash.\n\n# 1.0.0\nInitial release for UITweaks.\nAllows you to tweak certain UI, this release has the following tweaks:\n- Horizontal Guild Rails \n- Sticky DM button\n- Hide User DMs\n- Number Badge on DMs button"
+  },
+  {
     "name": "Ads",
     "description": "more stupit plugin",
     "version": "1.0.0",
